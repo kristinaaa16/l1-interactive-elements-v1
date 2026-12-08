@@ -1,0 +1,13 @@
+{
+  "name": "l1-interactive-elements-v1",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "npx playwright test",
+    "server": "vite --port 8080"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "vite": "^5.4.10"
+  }
+}
